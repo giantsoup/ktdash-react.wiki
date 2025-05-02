@@ -6,7 +6,12 @@ The authentication system in this application is built around a custom React hoo
 
 ## System Architecture
 ```mermaid
-graph TD A[Components] -->|Uses| B[useAuth Hook] B -->|API Calls| C[Backend API] B -->|Stores| D[Local Storage] D -->|Persists| B E[Protected Routes] -->|Validates| B
+graph TD
+    A[Components] -->|Uses| 
+    B[useAuth Hook] B -->|API Calls| 
+    C[Backend API] B -->|Stores| 
+    D[Local Storage] D -->|Persists| B 
+    E[Protected Routes] -->|Validates| B
 ```
 
 ## Key Components
